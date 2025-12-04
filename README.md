@@ -12,8 +12,8 @@
 ### 1. Клонирование репозитория
 
 ```bash
-git clone <ссылка-на-репозиторий>
-cd <название-репозитория>
+git clone https://github.com/ivan-14-trifonov/lear.git
+cd lear
 ```
 
 ### 2. Установка зависимостей
